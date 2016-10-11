@@ -13,8 +13,13 @@ The application for selling medicaments in pharmacy network.
 
 ***
 ## Business requirements
+* Searching and selling medicaments
+* Calculate salary for pharmacy worker
+
+***
+## Application features
 * Show available medicaments in current pharmacy shop
 * Selling medicaments to clients with system of discounts for some client
-* Calculation salary for pharmacy worker by counting total selling medicaments in current month
+* Calculation salary for pharmacy worker by counting total selling medicaments (get price without discounts) in current month
 * Pharmacy worker and administrator authorization
 * Show available medicaments in whole network pharmacy shop sorted by distance from current pharmacy shop
